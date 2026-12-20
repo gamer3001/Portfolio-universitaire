@@ -1,6 +1,6 @@
 # Portfolio Universitaire — Ainis Haichour
 
-> Lyceen . Maker . Passionne d'infra, d'automatisation et d'IA.
+> Etudiant . Maker . Passionne d'infra, d'automatisation et d'IA.
 
 Bienvenue sur le depot de mon portfolio personnel. C'est une vitrine de mes projets — persos, scolaires, ou nes d'un week-end ou j'avais juste envie de bidouiller quelque chose. Pas de framework, pas de build tools : que du HTML/CSS/JS ecrit a la main, page par page.
 
